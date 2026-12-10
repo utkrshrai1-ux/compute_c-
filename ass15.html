@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html>
+    <style>
+        fieldset {
+            border: 2px solid black; /* Makes the border thicker and solid black */
+            padding: 15px;           /* Adds comfortable space inside the box */
+        }
+
+        legend {
+            font-weight: bold;       /* Optional: makes the title stand out */
+            padding: 0 5px;          /* Adds tiny spacing around the title text */
+        }
+    </style>
 <form>
+     <fieldset>
+            <legend>Personal Details</legend>
     <label for="name">Name:</label>
     <input type="text" id="name" name="name" required>
     <br><br>
@@ -18,9 +31,9 @@
      <label>Hobbies:</label>
      <input type="radio" name="hobbies" value="reading">Reading
       <input type="checkbox" name="coding" value="coding">Coding
-      <input type="reset"
       <br><br>
       <label for="dob">D.O.B:</label>
       <input type="date" id="dob" name="dob" required>
+      </fieldset>
 </form>
 </html>
